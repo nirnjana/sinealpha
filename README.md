@@ -1,6 +1,6 @@
 # Raw Order Data Ingestion & Processing Engine
 
-This project imports a raw nested-style JSON order dump into MySQL using PHP. It validates each record, applies the required business rules, stores clean records in the `orders` table, and logs rejected records in `import_errors`.
+This project imports a raw JSON order dump into MySQL using PHP. It validates each record, applies the required business rules, stores clean records in the `orders` table, and logs rejected records in `import_errors`.
 
 ## Features
 
@@ -53,6 +53,16 @@ $env:DB_PORT="3306"
 $env:DB_NAME="order_ingestion"
 $env:DB_USER="root"
 $env:DB_PASS=""
+```
+
+On Windows Command Prompt:
+
+```cmd
+set DB_HOST=127.0.0.1
+set DB_PORT=3306
+set DB_NAME=order_ingestion
+set DB_USER=root
+set DB_PASS=
 ```
 
 4. Run the importer:
@@ -108,10 +118,19 @@ $cfg['Servers'][$i]['port'] = '3307';
 ```
 
 6. Restart XAMPP, then start Apache and MySQL again.
-7. Run the importer with the matching port:
+7. Run the importer with the matching port.
+
+PowerShell:
 
 ```powershell
 $env:DB_PORT="3307"
+C:\xampp\php\php.exe import_orders.php
+```
+
+Command Prompt:
+
+```cmd
+set DB_PORT=3307
 C:\xampp\php\php.exe import_orders.php
 ```
 
@@ -119,12 +138,12 @@ C:\xampp\php\php.exe import_orders.php
 
 ```text
 .
-├── import_orders.php
-├── orders_raw.json
-├── schema.sql
-├── src/
-│   └── OrderImporter.php
-└── README.md
+|-- import_orders.php
+|-- orders_raw.json
+|-- schema.sql
+|-- src/
+|   `-- OrderImporter.php
+`-- README.md
 ```
 
 ## Git Workflow for Submission
@@ -140,4 +159,4 @@ Implemented PHP import logic
 Added setup documentation
 ```
 
-Final submission should be pushed to GitLab as a merge request.
+Final submission should be pushed to GitHub or GitLab as a pull request or merge request.
