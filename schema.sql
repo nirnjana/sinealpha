@@ -1,0 +1,24 @@
+CREATE DATABASE IF NOT EXISTS order_ingestion;
+USE order_ingestion;
+
+CREATE TABLE IF NOT EXISTS orders (
+    id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+    order_id VARCHAR(50) NOT NULL UNIQUE,
+    customer_name VARCHAR(150) NOT NULL,
+    weight DECIMAL(10,2) NOT NULL,
+    subtotal DECIMAL(10,2) NOT NULL,
+    tax DECIMAL(10,2) NOT NULL,
+    delivery_fee DECIMAL(10,2) NOT NULL,
+    final_total DECIMAL(10,2) NOT NULL,
+    status ENUM('processed', 'failed') NOT NULL DEFAULT 'processed',
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+);
+
+CREATE TABLE IF NOT EXISTS import_errors (
+    id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+    order_id VARCHAR(50) NULL,
+    error_message VARCHAR(255) NOT NULL,
+    raw_payload JSON NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);

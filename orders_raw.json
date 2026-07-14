@@ -1,0 +1,107 @@
+[
+  {
+    "order_id": "ORD-1001",
+    "customer_name": "john doe",
+    "item_weight_kg": 2.5,
+    "purchase_amount": 150.00,
+    "order_date": "2026-06-01 10:30:00"
+  },
+  {
+    "order_id": "ORD-1002",
+    "customer_name": "jane smith",
+    "item_weight_kg": 8.0,
+    "purchase_amount": 340.50,
+    "order_date": "2026-06-02 11:15:00"
+  },
+  {
+    "order_id": "ORD-1003",
+    "customer_name": "alice johnson",
+    "item_weight_kg": 16.5,
+    "purchase_amount": 890.00,
+    "order_date": "2026-06-02 14:20:00"
+  },
+  {
+    "order_id": "ORD-1004",
+    "customer_name": "bob brown",
+    "item_weight_kg": -4.0,
+    "purchase_amount": 45.00,
+    "order_date": "2026-06-03 09:10:00"
+  },
+  {
+    "order_id": "ORD-1005",
+    "customer_name": "charlie davis",
+    "item_weight_kg": 4.9,
+    "purchase_amount": 120.00,
+    "order_date": "2026-06-04 16:45:00"
+  },
+  {
+    "order_id": "ORD-1006",
+    "customer_name": "diana prince",
+    "item_weight_kg": null,
+    "purchase_amount": 210.00,
+    "order_date": "2026-06-05 08:30:00"
+  },
+  {
+    "order_id": "ORD-1007",
+    "customer_name": "evan wright",
+    "item_weight_kg": 12.0,
+    "purchase_amount": 540.25,
+    "order_date": "2026-06-05 13:00:00"
+  },
+  {
+    "order_id": "ORD-1008",
+    "customer_name": "fiona clark",
+    "item_weight_kg": 6.5,
+    "purchase_amount": 310.00,
+    "order_date": "invalid_date_format_here"
+  },
+  {
+    "order_id": "ORD-1009",
+    "customer_name": "george miller",
+    "item_weight_kg": 20.0,
+    "purchase_amount": 1050.00,
+    "order_date": "2026-06-07 10:00:00"
+  },
+  {
+    "order_id": "ORD-1010",
+    "customer_name": "hannah scott",
+    "item_weight_kg": 1.5,
+    "purchase_amount": 60.00,
+    "order_date": "2026-06-08 09:45:00"
+  },
+  {
+    "order_id": "ORD-1009",
+    "customer_name": "george miller",
+    "item_weight_kg": 20.0,
+    "purchase_amount": 1050.00,
+    "order_date": "2026-06-07 10:00:00"
+  },
+  {
+    "order_id": "ORD-1012",
+    "customer_name": "ian thomas",
+    "item_weight_kg": 7.2,
+    "purchase_amount": 425.00,
+    "order_date": "2026-06-09 11:20:00"
+  },
+  {
+    "order_id": "ORD-1013",
+    "customer_name": "julia roberts",
+    "item_weight_kg": 14.8,
+    "purchase_amount": 750.00,
+    "order_date": "2026-06-10 15:30:00"
+  },
+  {
+    "order_id": "ORD-1014",
+    "customer_name": "kevin hart",
+    "item_weight_kg": 3.0,
+    "purchase_amount": 95.50,
+    "order_date": "2026-06-11 12:15:00"
+  },
+  {
+    "order_id": "ORD-1015",
+    "customer_name": "laura wilson",
+    "item_weight_kg": 10.0,
+    "purchase_amount": 500.00,
+    "order_date": "2026-06-12 14:05:00"
+  }
+]
